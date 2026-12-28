@@ -1,0 +1,4 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"R2","dummy_smd","smd",-25.000000,-20.000000,-45.000000,bottom
+"R1","dummy_smd","smd",15.000000,-10.000000,30.000000,top
+"R5","dummy_smd","smd",55.000000,-15.000000,180.000000,top

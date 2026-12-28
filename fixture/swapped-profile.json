@@ -1,0 +1,15 @@
+{
+  "board_sha256": "ef7999e3a01c1a2e8a0e7dadc34d7595211d9e716102889dc0ef1ff2622d37c1",
+  "bottom_negate_x": true,
+  "exclude_dnp": true,
+  "exclude_fp_th": true,
+  "kicad_version": "10.0.8",
+  "position_tolerance_mm": "0.000001",
+  "rotation_tolerance_deg": "0.000001",
+  "schema": "placement-audit.profile.v1",
+  "side": "both",
+  "smd_only": false,
+  "standalone_default_variant": true,
+  "units": "mm",
+  "use_drill_file_origin": true
+}
