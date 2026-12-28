@@ -1,0 +1,101 @@
+{
+  "board": {
+    "bytes": 10099,
+    "sha256": "ef7999e3a01c1a2e8a0e7dadc34d7595211d9e716102889dc0ef1ff2622d37c1"
+  },
+  "common_references": 3,
+  "declared_policy": {
+    "board_sha256": "ef7999e3a01c1a2e8a0e7dadc34d7595211d9e716102889dc0ef1ff2622d37c1",
+    "bottom_negate_x": true,
+    "exclude_dnp": true,
+    "exclude_fp_th": true,
+    "kicad_version": "10.0.8",
+    "position_tolerance_mm": "0.000001",
+    "rotation_tolerance_deg": "0.000001",
+    "schema": "placement-audit.profile.v1",
+    "side": "both",
+    "smd_only": false,
+    "standalone_default_variant": true,
+    "units": "mm",
+    "use_drill_file_origin": true
+  },
+  "expected_csv": {
+    "bytes": 215,
+    "sha256": "1e2b008c6ff24e6ac3dd22139b24c2d6711d3226481022e4fff9e81fec5d568b"
+  },
+  "expected_references": 3,
+  "limitations": [
+    "No BOM, schematic, electrical, assembly or manufacturing validation.",
+    "No coordinate registration, variant inference or package-geometry equivalence.",
+    "Profile and board hash bind a declared replay, not historical source or authorship.",
+    "Standalone snapshot and fresh config do not constitute an OS security sandbox."
+  ],
+  "max_common_coordinate_delta_mm": "40.000000",
+  "max_common_rotation_delta_deg": "0",
+  "mismatch_field_counts": {
+    "PosX": 2,
+    "PosY": 2
+  },
+  "mismatches": {
+    "R1": {
+      "PosX": {
+        "absolute_delta_mm": "40.000000",
+        "expected": "55.000000",
+        "observed": "15.000000"
+      },
+      "PosY": {
+        "absolute_delta_mm": "5.000000",
+        "expected": "-15.000000",
+        "observed": "-10.000000"
+      }
+    },
+    "R5": {
+      "PosX": {
+        "absolute_delta_mm": "40.000000",
+        "expected": "15.000000",
+        "observed": "55.000000"
+      },
+      "PosY": {
+        "absolute_delta_mm": "5.000000",
+        "expected": "-10.000000",
+        "observed": "-15.000000"
+      }
+    }
+  },
+  "missing_references": [],
+  "observed": {
+    "bytes": 215,
+    "sha256": "f4c94a414167cc0a14f65f8405d74435ad8f222119968e5b662a5bd256a25b3d"
+  },
+  "observed_references": 3,
+  "off_roster_references": [],
+  "profile": {
+    "bytes": 441,
+    "sha256": "7f776612e178d8827a47f9f9bcf78145936add7977cef2c5324a3d8b82e06e14"
+  },
+  "replay": {
+    "arguments": [
+      "pcb",
+      "export",
+      "pos",
+      "--format",
+      "csv",
+      "--side",
+      "both",
+      "--units",
+      "mm",
+      "--exclude-dnp",
+      "--exclude-fp-th",
+      "--use-drill-file-origin",
+      "--bottom-negate-x"
+    ],
+    "binary_sha256": "921d492f1e394f4d651cd04124942e5c2d52c29ed64ef591c119044ef38d864d",
+    "returncode": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout_sha256": "a291966f1897e3739aef062a288843f9be83a61fb020a17152dc3119a6f8d9ff",
+    "version": "10.0.8"
+  },
+  "schema": "placement-audit.report.v1",
+  "scope": "same-version standalone default-variant KiCad CSV export, not original run provenance",
+  "status": "MISMATCH_UNDER_DECLARED_EXPORT_POLICY"
+}
