@@ -1,0 +1,383 @@
+{
+  "board_sha256": "0490becce872ff3bd62e3ebb9fb32dd4e7daeb33d746efbf6b4ce004be8b66ff",
+  "kicad_version": "10.0.8",
+  "options": [
+    "exclude-dnp",
+    "smd-only",
+    "exclude-fp-th",
+    "use-drill-file-origin",
+    "bottom-negate-x"
+  ],
+  "pairs": {
+    "all_pairs": 496,
+    "equal_count_different_refs": 48,
+    "equal_refs_different_payload": 72,
+    "equal_row_count": 128,
+    "identical_bytes": 8
+  },
+  "profiles": [
+    {
+      "profile": "00000",
+      "references": [
+        "J1",
+        "R1",
+        "R2",
+        "R3",
+        "R5",
+        "U1"
+      ],
+      "rows": 6,
+      "sha256": "92a2f656c16c4d264d4374be496f8cbcd6166b562a931351c0c4eacdf3c94cb0"
+    },
+    {
+      "profile": "00001",
+      "references": [
+        "J1",
+        "R1",
+        "R2",
+        "R3",
+        "R5",
+        "U1"
+      ],
+      "rows": 6,
+      "sha256": "289a7eaeff07fbc4cb2d0ffbe0487d4f0b240bb97451bd2859d80ea69cdbba44"
+    },
+    {
+      "profile": "00010",
+      "references": [
+        "J1",
+        "R1",
+        "R2",
+        "R3",
+        "R5",
+        "U1"
+      ],
+      "rows": 6,
+      "sha256": "b0aa21d45183fe61907745027db93e4f95511364f02f6db1c3478d71c4b54cb4"
+    },
+    {
+      "profile": "00011",
+      "references": [
+        "J1",
+        "R1",
+        "R2",
+        "R3",
+        "R5",
+        "U1"
+      ],
+      "rows": 6,
+      "sha256": "c7dc669c6973e0080514c430dfeb448759ae77f22d222b47f1ffde7226813d6d"
+    },
+    {
+      "profile": "00100",
+      "references": [
+        "R1",
+        "R2",
+        "R3",
+        "R5"
+      ],
+      "rows": 4,
+      "sha256": "e8eecc7f3c8b84bfa12949e407609aaf85b6e3fab51e26de02188e82bbc805ca"
+    },
+    {
+      "profile": "00101",
+      "references": [
+        "R1",
+        "R2",
+        "R3",
+        "R5"
+      ],
+      "rows": 4,
+      "sha256": "02ceaeab67f530ada3b006bcc8b280cb15a10cbeddba04d0b088a414fcbe6e2f"
+    },
+    {
+      "profile": "00110",
+      "references": [
+        "R1",
+        "R2",
+        "R3",
+        "R5"
+      ],
+      "rows": 4,
+      "sha256": "ea3edbce563c844b74ef706eab3c44405fe4317dbb4c99234290cb56a28c8280"
+    },
+    {
+      "profile": "00111",
+      "references": [
+        "R1",
+        "R2",
+        "R3",
+        "R5"
+      ],
+      "rows": 4,
+      "sha256": "165381f6b7f9d5310bb589930e4b405cd9159128a24b4703bd94f3bf861af88c"
+    },
+    {
+      "profile": "01000",
+      "references": [
+        "R1",
+        "R2",
+        "R3",
+        "R5",
+        "U1"
+      ],
+      "rows": 5,
+      "sha256": "a0fcfb9c50608e91a72c5cfb3e6047725c6c6d5cb13af8de31171610670e5ca1"
+    },
+    {
+      "profile": "01001",
+      "references": [
+        "R1",
+        "R2",
+        "R3",
+        "R5",
+        "U1"
+      ],
+      "rows": 5,
+      "sha256": "75ba05636ea877b7ce71b9a6cd095eb1ffe0ce2a444c5ebfc30f8dac19a5958d"
+    },
+    {
+      "profile": "01010",
+      "references": [
+        "R1",
+        "R2",
+        "R3",
+        "R5",
+        "U1"
+      ],
+      "rows": 5,
+      "sha256": "fcc90d8fe592702648899f5254637b81ebe70c69a36ae178a6b1b357ce18ec06"
+    },
+    {
+      "profile": "01011",
+      "references": [
+        "R1",
+        "R2",
+        "R3",
+        "R5",
+        "U1"
+      ],
+      "rows": 5,
+      "sha256": "47670a9f8bfa3d6b48c23faefc0b53a04f310b36fb387baacb4bda82f0463afd"
+    },
+    {
+      "profile": "01100",
+      "references": [
+        "R1",
+        "R2",
+        "R3",
+        "R5"
+      ],
+      "rows": 4,
+      "sha256": "e8eecc7f3c8b84bfa12949e407609aaf85b6e3fab51e26de02188e82bbc805ca"
+    },
+    {
+      "profile": "01101",
+      "references": [
+        "R1",
+        "R2",
+        "R3",
+        "R5"
+      ],
+      "rows": 4,
+      "sha256": "02ceaeab67f530ada3b006bcc8b280cb15a10cbeddba04d0b088a414fcbe6e2f"
+    },
+    {
+      "profile": "01110",
+      "references": [
+        "R1",
+        "R2",
+        "R3",
+        "R5"
+      ],
+      "rows": 4,
+      "sha256": "ea3edbce563c844b74ef706eab3c44405fe4317dbb4c99234290cb56a28c8280"
+    },
+    {
+      "profile": "01111",
+      "references": [
+        "R1",
+        "R2",
+        "R3",
+        "R5"
+      ],
+      "rows": 4,
+      "sha256": "165381f6b7f9d5310bb589930e4b405cd9159128a24b4703bd94f3bf861af88c"
+    },
+    {
+      "profile": "10000",
+      "references": [
+        "J1",
+        "R1",
+        "R2",
+        "R5",
+        "U1"
+      ],
+      "rows": 5,
+      "sha256": "8eb577a39d8ad224e82490c69a02afaa89719784d8f75a930ace7699a10e3d62"
+    },
+    {
+      "profile": "10001",
+      "references": [
+        "J1",
+        "R1",
+        "R2",
+        "R5",
+        "U1"
+      ],
+      "rows": 5,
+      "sha256": "385c94df7df41c645c090a65505a1d3ce8cea44f6384d611962dd76c81470196"
+    },
+    {
+      "profile": "10010",
+      "references": [
+        "J1",
+        "R1",
+        "R2",
+        "R5",
+        "U1"
+      ],
+      "rows": 5,
+      "sha256": "614693be19a7664cf7c29ca92cffb60a070d92cb4e75eba070939ad1ab721093"
+    },
+    {
+      "profile": "10011",
+      "references": [
+        "J1",
+        "R1",
+        "R2",
+        "R5",
+        "U1"
+      ],
+      "rows": 5,
+      "sha256": "d5fa8503779f8043681060c55823a70a68dabe14f4285b61e11578b766856257"
+    },
+    {
+      "profile": "10100",
+      "references": [
+        "R1",
+        "R2",
+        "R5"
+      ],
+      "rows": 3,
+      "sha256": "4993489725c3c9fd0669b6481bd7efe5b0b4aa1eed7094e51385faf9268b5726"
+    },
+    {
+      "profile": "10101",
+      "references": [
+        "R1",
+        "R2",
+        "R5"
+      ],
+      "rows": 3,
+      "sha256": "438696403060b580a1d1b4f95bbb4dad4ba124ef96ba482b5d26c716a08be5d1"
+    },
+    {
+      "profile": "10110",
+      "references": [
+        "R1",
+        "R2",
+        "R5"
+      ],
+      "rows": 3,
+      "sha256": "b747755662addbb39a351bcc6536399076fd3098db22b2053363913fba997fda"
+    },
+    {
+      "profile": "10111",
+      "references": [
+        "R1",
+        "R2",
+        "R5"
+      ],
+      "rows": 3,
+      "sha256": "f4c94a414167cc0a14f65f8405d74435ad8f222119968e5b662a5bd256a25b3d"
+    },
+    {
+      "profile": "11000",
+      "references": [
+        "R1",
+        "R2",
+        "R5",
+        "U1"
+      ],
+      "rows": 4,
+      "sha256": "0bb432c7a2cae3e32f9205019cc6679b635465b9d51a7208741fc029c0d113eb"
+    },
+    {
+      "profile": "11001",
+      "references": [
+        "R1",
+        "R2",
+        "R5",
+        "U1"
+      ],
+      "rows": 4,
+      "sha256": "ab33b6b432439fec5b83d78be7803f1815f71862a84bfaf36d09e8de6f5a8a43"
+    },
+    {
+      "profile": "11010",
+      "references": [
+        "R1",
+        "R2",
+        "R5",
+        "U1"
+      ],
+      "rows": 4,
+      "sha256": "4eb4e74fc55b2ff579e53ae5c7235df49a5f79c204af5721d17a421b89ce50ab"
+    },
+    {
+      "profile": "11011",
+      "references": [
+        "R1",
+        "R2",
+        "R5",
+        "U1"
+      ],
+      "rows": 4,
+      "sha256": "5054e2c73c51bd9ba54e84a5f6ff383300db81f9a33dfaa30ea40a4866f368dc"
+    },
+    {
+      "profile": "11100",
+      "references": [
+        "R1",
+        "R2",
+        "R5"
+      ],
+      "rows": 3,
+      "sha256": "4993489725c3c9fd0669b6481bd7efe5b0b4aa1eed7094e51385faf9268b5726"
+    },
+    {
+      "profile": "11101",
+      "references": [
+        "R1",
+        "R2",
+        "R5"
+      ],
+      "rows": 3,
+      "sha256": "438696403060b580a1d1b4f95bbb4dad4ba124ef96ba482b5d26c716a08be5d1"
+    },
+    {
+      "profile": "11110",
+      "references": [
+        "R1",
+        "R2",
+        "R5"
+      ],
+      "rows": 3,
+      "sha256": "b747755662addbb39a351bcc6536399076fd3098db22b2053363913fba997fda"
+    },
+    {
+      "profile": "11111",
+      "references": [
+        "R1",
+        "R2",
+        "R5"
+      ],
+      "rows": 3,
+      "sha256": "f4c94a414167cc0a14f65f8405d74435ad8f222119968e5b662a5bd256a25b3d"
+    }
+  ],
+  "unique_csv_payloads": 24,
+  "unique_reference_sets": 6,
+  "unique_row_counts": 4
+}
